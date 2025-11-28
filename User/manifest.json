@@ -1,0 +1,25 @@
+{
+  "name": "Yazaki Employee Portal",
+  "short_name": "Yazaki",
+  "description": "Access payslips, payroll history, and notifications from the Yazaki employee portal.",
+  "start_url": "/User/login.php",
+  "scope": "/User/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#003399",
+  "icons": [
+    {
+      "src": "YAZAKI-TORRES-LOGO.webp",
+      "sizes": "192x192",
+      "type": "image/webp",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "YAZAKI-TORRES-LOGO.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
